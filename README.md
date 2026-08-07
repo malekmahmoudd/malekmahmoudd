@@ -1,5 +1,5 @@
 #  About Me:
-I build and deploy deep learning systems spanning NLP, computer vision, and applied LLM workflows — from LSTM-based text classifiers and a German–English sequence-to-sequence translator to YOLO-based object detection and CNN image classifiers, primarily using TensorFlow, PyTorch, and Keras.<br>My recent work extends into large language models, including prompt-engineering pipelines and code generation with DeepSeek-R1.<br>I hold AWS and Azure AI certifications and rank in the top 2% of Kaggle's Notebooks tier, reflecting consistent, hands-on model-building rather than one-off experiments.
+I build and deploy deep learning systems spanning NLP, computer vision, and applied LLM workflows — from LSTM-based text classifiers to YOLO-based object detection and CNN image classifiers, primarily using TensorFlow, PyTorch, and Keras.<br>My recent work extends into large language models, including prompt-engineering pipelines and code generation with DeepSeek-R1.<br>I hold AWS and Azure AI certifications and rank in the top 2% of Kaggle's Notebooks tier, reflecting consistent, hands-on model-building rather than one-off experiments.
 
 
 ##  Socials:
